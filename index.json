@@ -3,5 +3,28 @@
   "format_version": 1,
   "repository": "vincentmakes/turbo-ea-translations",
   "pack_url": "https://raw.githubusercontent.com/vincentmakes/turbo-ea-translations/{ref}/{path}",
-  "languages": []
+  "languages": [
+    {
+      "code": "nl-NL",
+      "name": "Nederlands",
+      "english_name": "Dutch",
+      "rtl": false,
+      "app_version": "2.226.0",
+      "path": "packs/nl-NL/pack.json",
+      "sha256": "64a6a2fced378d9fe8bca5b16c9f11b062555920b16ee52be53499021683f158",
+      "size": 1057577,
+      "updated": "2026-12-01T03:06:19Z",
+      "commit": "5a7ae50206b62087a7a9da87ba63066ac08b8924",
+      "strings": 8390,
+      "ui_strings": 7943,
+      "metamodel_strings": 447,
+      "english_strings": 7943,
+      "translated": 7943,
+      "current": 7943,
+      "identical_to_english": 430,
+      "coverage": 100.0,
+      "coverage_differing": 94.6,
+      "compared_with": "v2.226.0"
+    }
+  ]
 }
