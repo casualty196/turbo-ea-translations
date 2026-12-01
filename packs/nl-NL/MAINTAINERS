@@ -1,0 +1,6 @@
+# Maintainers of the nl-NL language pack, one per line: GitHub login and numeric user id.
+# The id is what counts (https://api.github.com/users/<login> shows it); a line without one is ignored.
+# A pull request from a maintainer merges automatically once it passes the checks;
+# any other change to this pack needs an approving review from a maintainer.
+# Changes to this file are made by the repository owner.
+casualty196 328029175
