@@ -14,6 +14,63 @@ recent version of the pack automatically.
 [release](https://github.com/casualty196/turbo-ea-translations/releases) and import it manually under **Admin → Settings →
 General → Custom Languages → Import language pack**.
 
+## [2.233.0] – 2026-12-08
+
+ArchiMate notation and new dashboard charts.
+
+### Added
+- 111 strings in `common`: ArchiMate elements, layers and relationships, and
+  the new dashboard charts (bubble, calendar heatmap, radar, area, stacked
+  bars) with their settings and presets.
+- 37 strings in `admin`: ArchiMate element and relationship per card type and
+  relation type in the metamodel, applying ArchiMate colours and restoring the
+  default colours, recalculation messages in Calculations, security-log fields.
+- 27 strings in `diagrams`: applying and updating ArchiMate notation in the
+  diagram editor, notation choice for new diagrams.
+- 3 strings in `inventory` (import of archived cards) and 3 in `reports`
+  (notation choice for dependency diagrams).
+
+### Changed
+- None in existing strings. 25 of the new strings were revised before release:
+  - *measure* is "maatstaf", as in the existing dashboard settings;
+  - *mapping* is "koppeling", so it does not clash with the ArchiMate
+    relationship *Assignment* ("Toewijzing");
+  - ArchiMate *Serving* is "Gebruik"; *Flow* stays "Flow", as elsewhere in the
+    app;
+  - "kaart- en relatietypes", "datakwaliteit", "Beveiligings- en beheerlog"
+    and "de module Diagrammen", matching existing strings;
+  - neutral form of address in system explanations ("Dit kan in één stap
+    ongedaan worden gemaakt").
+- ArchiMate element names are in Dutch, matching the Dutch card types of the
+  metamodel; common EA terms (*Capability*, *Deliverable*, *Resource*,
+  *Stakeholder*, *Plateau*, *Triggering*) stay in English.
+
+### Stats
+- 8174/8174 interface strings plus 447 metamodel labels (8621 in total);
+  94.5% translated, 446 identical to English.
+- `check_pack.py`: valid, 0 problems.
+
+## [2.230.0] – 2026-12-04
+
+Stakeholder filters on web portals and in the inventory.
+
+### Added
+- 10 strings in `admin`: stakeholder filters and the Observer preset on web
+  portals, security-log value.
+- 7 strings in `inventory`: stakeholder filter states and column hints.
+- 2 strings in `reports`: stakeholders in the portfolio report.
+
+### Changed
+- None in existing strings. Terminology in the new strings, consistent with
+  the rest of the pack: the Observer role is "Volger" (as in the metamodel),
+  *permission* is "recht" (not "machtiging"), "kaarttypes" (not "kaarttypen"),
+  "niet meer" (not "niet langer").
+
+### Stats
+- 7993/7993 interface strings plus 447 metamodel labels (8440 in total);
+  94.6% translated, 434 identical to English.
+- `check_pack.py`: valid, 0 problems.
+
 ## [2.229.0] – 2026-12-02
 
 Organization links on BPMN pools and lanes.
@@ -86,6 +143,8 @@ revision (neutral form of address).
 ### Stats
 - `check_pack.py`: valid, 0 problems.
 
+[2.233.0]: https://github.com/casualty196/turbo-ea-translations/releases/tag/nl-NL-2.233.0
+[2.230.0]: https://github.com/casualty196/turbo-ea-translations/releases/tag/nl-NL-2.230.0
 [2.229.0]: https://github.com/casualty196/turbo-ea-translations/releases/tag/nl-NL-2.229.0
 [2.228.0]: https://github.com/casualty196/turbo-ea-translations/releases/tag/nl-NL-2.228.0
 [2.226.0]: https://github.com/casualty196/turbo-ea-translations/releases/tag/nl-NL-2.226.0
