@@ -31,22 +31,22 @@
       "name": "Svenska",
       "english_name": "Swedish",
       "rtl": false,
-      "app_version": "2.241.2",
+      "app_version": "2.243.0",
       "path": "packs/sv-SE/pack.json",
-      "sha256": "1f94e7fab7b4be1e081caed718b1644b6c00c83367b95d5ff36ce4deaae3d6f5",
-      "size": 1089952,
-      "updated": "2026-12-12T20:18:54Z",
-      "commit": "b449b78b63d73fc232dbbed260bc86c14cdcefb6",
-      "strings": 8700,
-      "ui_strings": 8246,
+      "sha256": "e2d357b6f82771bd8609e10e56a4b1619e5412a2668305c7088269c74c867e8c",
+      "size": 1091032,
+      "updated": "2026-12-14T20:29:29Z",
+      "commit": "5f20a8a77fc8affb23d19e27d6e5c9fd67346e14",
+      "strings": 8706,
+      "ui_strings": 8252,
       "metamodel_strings": 454,
-      "english_strings": 8246,
-      "translated": 8246,
-      "current": 8246,
+      "english_strings": 8252,
+      "translated": 8252,
+      "current": 8252,
       "identical_to_english": 337,
       "coverage": 100.0,
       "coverage_differing": 95.9,
-      "compared_with": "v2.241.2"
+      "compared_with": "v2.243.0"
     }
   ]
 }
